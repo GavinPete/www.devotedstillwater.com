@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Devoted | Stillwater, Oklahoma</title>
+  <meta name="description" content="Devoted is a family-owned Asian restaurant in Stillwater, OK, located inside CM Asian Market. Ramen, Asian Fusion, and Chinese favorites." />
+  <meta name="theme-color" content="#0b0b0b" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Devoted | Stillwater, OK" />
+  <meta property="og:description" content="Family-owned Asian restaurant inside CM Asian Market. Ramen, Asian Fusion, Chinese." />
+  <meta property="og:type" content="website" />
+
+  <!-- Basic favicon (optional) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%9C%3C/text%3E%3C/svg%3E">
+
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --panel:#111214;
+      --panel2:#0f1012;
+      --text:#f3f3f3;
+      --muted:#b9bcc2;
+      --line:rgba(255,255,255,.08);
+      --accent:#e2b86f;
+      --accent2:#9dd8ff;
+      --shadow: 0 18px 50px rgba(0,0,0,.55);
+      --radius:18px;
+      --radius2:26px;
+      --max:1120px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 20% -10%, rgba(226,184,111,.16), transparent 55%),
+        radial-gradient(900px 600px at 100% 0%, rgba(157,216,255,.10), transparent 60%),
+        linear-gradient(180deg, #070708 0%, #0b0b0b 60%, #070708 100%);
+      line-height:1.55;
+    }
+
+    a{color:inherit; text-decoration:none}
+    a:hover{opacity:.95}
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 18px}
+
+    /* Top bar */
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(11,11,11,.72);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:12px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px; min-width:180px;
+    }
+    .logo{
+      width:38px; height:38px; border-radius:12px;
+      background: linear-gradient(135deg, rgba(226,184,111,.95), rgba(157,216,255,.65));
+      box-shadow: 0 10px 22px rgba(0,0,0,.35);
+      display:grid; place-items:center; color:#121212; font-weight:900;
+      letter-spacing:.02em;
+    }
+    .brand h1{
+      font-size:14px; margin:0; letter-spacing:.16em; text-transform:uppercase;
+    }
+    .brand span{
+      display:block; margin-top:2px;
+      font-size:12px; color:var(--muted); letter-spacing:.02em; text-transform:none;
+    }
+
+    nav ul{
+      list-style:none; padding:0; margin:0;
+      display:flex; gap:18px; align-items:center;
+    }
+    nav a{
+      font-size:13px; color:var(--muted);
+      padding:10px 10px; border-radius:12px;
+      transition: background .18s ease, color .18s ease, transform .18s ease;
+      display:inline-flex;
+    }
+    nav a:hover{
+      background: rgba(255,255,255,.05);
+      color: var(--text);
+      transform: translateY(-1px);
+    }
+
+    .navActions{display:flex; gap:10px; align-items:center}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding:10px 12px;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color:var(--text);
+      font-size:13px;
+      transition: transform .18s ease, background .18s ease, border-color .18s ease;
+      white-space:nowrap;
+    }
+    .btn:hover{
+      transform: translateY(-1px);
+      background: rgba(255,255,255,.06);
+      border-color: rgba(255,255,255,.14);
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(226,184,111,.22), rgba(157,216,255,.14));
+      border-color: rgba(226,184,111,.35);
+    }
+    .btn.primary:hover{border-color: rgba(226,184,111,.55)}
+    .hamburger{display:none}
+
+    /* Hero */
+    .hero{
+      padding:52px 0 20px;
+    }
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(17,18,20,.92), rgba(15,16,18,.88));
+      border:1px solid var(--line);
+      border-radius: var(--radius2);
+      box-shadow: var(--shadow);
+    }
+    .heroMain{
+      padding:28px;
+      position:relative;
+      overflow:hidden;
+    }
+    .heroMain:before{
+      content:"";
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(800px 420px at 30% 0%, rgba(226,184,111,.20), transparent 55%),
+        radial-gradient(700px 420px at 90% 10%, rgba(157,216,255,.14), transparent 60%);
+      pointer-events:none;
+    }
+    .heroMain > *{position:relative}
+    .kicker{
+      display:inline-flex;
+      gap:10px; align-items:center;
+      padding:8px 12px;
+      border:1px solid rgba(226,184,111,.25);
+      background: rgba(226,184,111,.07);
+      color: #f7e7c2;
+      border-radius: 999px;
+      font-size:12px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+    .title{
+      margin:14px 0 10px;
+      font-size:44px;
+      line-height:1.1;
+      letter-spacing:-.02em;
+    }
+    .subtitle{
+      margin:0 0 18px;
+      color: var(--muted);
+      max-width: 58ch;
+      font-size:15px;
+    }
+    .pillRow{
+      display:flex; flex-wrap:wrap; gap:10px;
+      margin: 16px 0 20px;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:9px 12px;
+      border-radius: 999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size:13px;
+    }
+    .pill b{color:var(--text); font-weight:650}
+
+    .heroCtas{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px}
+
+    .heroSide{
+      padding:18px;
+      display:flex; flex-direction:column; gap:12px;
+    }
+    .mini{
+      padding:16px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.02);
+    }
+    .mini h3{margin:0 0 6px; font-size:14px; letter-spacing:.12em; text-transform:uppercase}
+    .mini p{margin:0; color:var(--muted); font-size:13px}
+    .statusRow{
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      margin-top:10px;
+      padding-top:10px;
+      border-top:1px dashed rgba(255,255,255,.12);
+      font-size:13px;
+      color:var(--muted);
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+      font-size:12px;
+      white-space:nowrap;
+    }
+    .dot{
+      width:8px; height:8px; border-radius:50%;
+      background:#999;
+      box-shadow: 0 0 0 4px rgba(255,255,255,.06);
+    }
+    .dot.open{background:#61e08a}
+    .dot.closed{background:#ff6b6b}
+
+    /* Sections */
+    section{padding:30px 0}
+    .sectionHead{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:14px;
+      margin-bottom:14px;
+    }
+    .sectionHead h2{
+      margin:0;
+      font-size:18px;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+    }
+    .sectionHead p{
+      margin:0;
+      color:var(--muted);
+      font-size:13px;
+      max-width:70ch;
+    }
+
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    .grid2{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+
+    .feature{
+      padding:18px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.02);
+    }
+    .feature h3{margin:0 0 6px; font-size:15px}
+    .feature p{margin:0; color:var(--muted); font-size:13px}
+    .feature .icon{
+      width:38px; height:38px; border-radius:14px;
+      display:grid; place-items:center;
+      background: rgba(226,184,111,.12);
+      border:1px solid rgba(226,184,111,.22);
+      margin-bottom:10px;
+      color:#f7e7c2;
+      font-weight:800;
+    }
+
+    /* Hours table */
+    table{
+      width:100%;
+      border-collapse:separate;
+      border-spacing:0;
+      overflow:hidden;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.02);
+    }
+    th, td{
+      padding:12px 12px;
+      border-bottom:1px solid var(--line);
+      font-size:13px;
+      color: var(--muted);
+    }
+    th{
+      text-align:left;
+      color: var(--text);
+      font-weight:700;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      font-size:12px;
+      background: rgba(255,255,255,.03);
+    }
+    tr:last-child td{border-bottom:none}
+    td b{color:var(--text); font-weight:650}
+
+    /* Map */
+    .map{
+      width:100%;
+      height: 360px;
+      border:0;
+      border-radius: var(--radius);
+      overflow:hidden;
+      background: rgba(255,255,255,.02);
+      border:1px solid var(--line);
+    }
+
+    /* Reviews */
+    .quote{
+      padding:18px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.02);
+      position:relative;
+      overflow:hidden;
+    }
+    .quote:before{
+      content:"“";
+      position:absolute; top:-10px; left:12px;
+      font-size:76px; color: rgba(226,184,111,.20);
+      font-family: Georgia, serif;
+      pointer-events:none;
+    }
+    .quote p{margin:0; color:var(--text); font-size:14px}
+    .quote small{display:block; margin-top:10px; color:var(--muted); font-size:12px}
+
+    footer{
+      padding:30px 0 50px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:12px;
+    }
+    .footerRow{display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap}
+    .finePrint{max-width:85ch}
+
+    /* Mobile */
+    @media (max-width: 900px){
+      .heroGrid{grid-template-columns:1fr; }
+      .title{font-size:38px}
+      .grid3{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+      nav ul{display:none}
+      .hamburger{
+        display:inline-flex;
+        width:44px; height:44px;
+        border-radius:14px;
+        border:1px solid var(--line);
+        background: rgba(255,255,255,.03);
+        align-items:center; justify-content:center;
+        cursor:pointer;
+      }
+      .mobileMenu{
+        display:none;
+        padding: 0 0 14px;
+      }
+      .mobileMenu a{
+        display:block;
+        padding:10px 12px;
+        border-radius:14px;
+        color:var(--muted);
+      }
+      .mobileMenu a:hover{background: rgba(255,255,255,.05); color:var(--text)}
+    }
+  </style>
+
+  <!-- Structured data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Restaurant",
+    "name":"Devoted",
+    "servesCuisine":["Ramen","Asian Fusion","Chinese"],
+    "priceRange":"$$",
+    "telephone":"+1-405-332-4144",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"613 S Lewis St",
+      "addressLocality":"Stillwater",
+      "addressRegion":"OK",
+      "postalCode":"74074",
+      "addressCountry":"US"
+    },
+    "openingHoursSpecification":[
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+       "opens":"11:00","closes":"14:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+       "opens":"17:00","closes":"20:00"}
+    ],
+    "sameAs":[
+      "https://www.facebook.com/devotedstillwaterok/",
+      "https://www.yelp.com/biz/devoted-stillwater"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="Devoted home">
+          <div class="logo">D</div>
+          <div>
+            <h1>Devoted</h1>
+            <span>Stillwater, Oklahoma</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hours">Hours</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+        </nav>
+
+        <div class="navActions">
+          <a class="btn" href="tel:+14053324144" aria-label="Call Devoted">(405) 332-4144</a>
+          <a class="btn primary" href="https://www.facebook.com/devotedstillwaterok/" target="_blank" rel="noreferrer">View Menu / Updates</a>
+
+          <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span style="font-weight:900; font-size:18px;">≡</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobileMenu" id="mobileMenu" aria-label="Mobile">
+        <a href="#about">About</a>
+        <a href="#hours">Hours</a>
+        <a href="#menu">Menu</a>
+        <a href="#location">Location</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div class="heroGrid">
+        <div class="card heroMain">
+          <div class="kicker">Inside CM Asian Market • Family-owned</div>
+          <h2 class="title">Devoted</h2>
+          <p class="subtitle">
+            A local Stillwater spot known for ramen and Asian comfort favorites—tucked inside the CM Asian Market.
+            Come by for lunch or dinner and check Facebook for the latest specials.
+          </p>
+
+          <div class="pillRow" aria-label="Quick info">
+            <div class="pill"><b>Address:</b> 613 S Lewis St, Stillwater, OK 74074</div>
+            <div class="pill"><b>Phone:</b> (405) 332-4144</div>
+            <div class="pill"><b>Cuisine:</b> Ramen • Asian Fusion • Chinese</div>
+          </div>
+
+          <div class="heroCtas">
+            <a class="btn primary" href="https://www.google.com/maps?q=Devoted+613+S+Lewis+St+Stillwater+OK+74074" target="_blank" rel="noreferrer">
+              Get Directions
+            </a>
+            <a class="btn" href="#hours">See Hours</a>
+            <a class="btn" href="https://www.yelp.com/biz/devoted-stillwater" target="_blank" rel="noreferrer">
+              Read Yelp Reviews
+            </a>
+          </div>
+        </div>
+
+        <aside class="card heroSide" aria-label="Status and highlights">
+          <div class="mini">
+            <h3>Today’s Status</h3>
+            <p id="statusText">Checking hours…</p>
+            <div class="statusRow">
+              <span class="badge"><span id="statusDot" class="dot"></span> <span id="openBadge">—</span></span>
+              <span id="nextChange">—</span>
+            </div>
+          </div>
+
+          <div class="mini">
+            <h3>Quick Links</h3>
+            <p style="margin-bottom:10px;">Menu updates and posts are most current on Facebook.</p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a class="btn" href="https://www.facebook.com/devotedstillwaterok/" target="_blank" rel="noreferrer">Facebook</a>
+              <a class="btn" href="https://www.yelp.com/biz/devoted-stillwater" target="_blank" rel="noreferrer">Yelp</a>
+              <a class="btn" href="tel:+14053324144">Call</a>
+            </div>
+          </div>
+
+          <div class="mini">
+            <h3>What to Expect</h3>
+            <p>Casual, cozy, and a true “hidden gem” setup—inside the market, with a straightforward order-and-enjoy vibe.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>About</h2>
+            <p>Devoted is a family-owned restaurant in Stillwater, located inside CM Asian Market.</p>
+          </div>
+        </div>
+
+        <div class="grid3">
+          <div class="feature">
+            <div class="icon">🍜</div>
+            <h3>Ramen & comfort bowls</h3>
+            <p>Hearty broths, noodles, and rotating favorites. Check Facebook for weekly menu posts.</p>
+          </div>
+
+          <div class="feature">
+            <div class="icon">🥟</div>
+            <h3>Shareables</h3>
+            <p>Dumplings, wontons, and small plates—great for splitting with friends.</p>
+          </div>
+
+          <div class="feature">
+            <div class="icon">📍</div>
+            <h3>Hidden-spot energy</h3>
+            <p>Find Devoted in the back of CM Asian Market at 613 S Lewis St.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>Hours</h2>
+            <p>Based on the posted hours: lunch 11:00–2:30 and dinner 5:00–8:00 (Mon–Sat), closed Sunday.</p>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="card" style="padding:18px;">
+            <table aria-label="Hours table">
+              <thead>
+                <tr><th>Day</th><th>Lunch</th><th>Dinner</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><b>Mon</b></td><td>11:00 AM – 2:30 PM</td><td>5:00 PM – 8:00 PM</td></tr>
+                <tr><td><b>Tue</b></td><td>11:00 AM – 2:30 PM</td><td>5:00 PM – 8:00 PM</td></tr>
+                <tr><td><b>Wed</b></td><td>11:00 AM – 2:30 PM</td><td>5:00 PM – 8:00 PM</td></tr>
+                <tr><td><b>Thu</b></td><td>11:00 AM – 2:30 PM</td><td>5:00 PM – 8:00 PM</td></tr>
+                <tr><td><b>Fri</b></td><td>11:00 AM – 2:30 PM</td><td>5:00 PM – 8:00 PM</td></tr>
+                <tr><td><b>Sat</b></td><td>11:00 AM – 2:30 PM</td><td>5:00 PM – 8:00 PM</td></tr>
+                <tr><td><b>Sun</b></td><td>Closed</td><td>Closed</td></tr>
+              </tbody>
+            </table>
+            <p style="margin:12px 0 0; color:var(--muted); font-size:12px;">
+              For holiday changes or special events, check Facebook for the latest update.
+            </p>
+          </div>
+
+          <div class="card" style="padding:18px;">
+            <h3 style="margin:0 0 8px; font-size:15px;">Need it fast?</h3>
+            <p style="margin:0 0 14px; color:var(--muted); font-size:13px;">
+              Call ahead or check posts for the most current menu and specials.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a class="btn primary" href="tel:+14053324144">Call Devoted</a>
+              <a class="btn" href="https://www.facebook.com/devotedstillwaterok/" target="_blank" rel="noreferrer">Menu / Specials</a>
+              <a class="btn" href="https://www.yelp.com/biz/devoted-stillwater" target="_blank" rel="noreferrer">Yelp</a>
+            </div>
+
+            <div style="margin-top:16px; padding-top:16px; border-top:1px solid var(--line);">
+              <h3 style="margin:0 0 8px; font-size:15px;">Address</h3>
+              <p style="margin:0; color:var(--muted); font-size:13px;">
+                613 S Lewis St, Stillwater, OK 74074
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>Menu</h2>
+            <p>Instead of hard-coding a menu that can go stale, this section sends people to the most current posts.</p>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="card" style="padding:18px;">
+            <h3 style="margin:0 0 8px; font-size:15px;">Most current menu</h3>
+            <p style="margin:0 0 14px; color:var(--muted); font-size:13px;">
+              Devoted shares updates and menu info on Facebook—tap below to view the latest.
+            </p>
+            <a class="btn primary" href="https://www.facebook.com/devotedstillwaterok/" target="_blank" rel="noreferrer">View Facebook Posts</a>
+
+            <div style="margin-top:16px; padding-top:16px; border-top:1px solid var(--line);">
+              <h3 style="margin:0 0 8px; font-size:15px;">Popular picks (from Yelp)</h3>
+              <ul style="margin:0; padding-left:18px; color:var(--muted); font-size:13px;">
+                <li>Chili Shoyu Ramen</li>
+                <li>Chinese Beef Noodle Soup</li>
+                <li>Beef Pho</li>
+                <li>Chili Oil Pork Wontons</li>
+              </ul>
+              <p style="margin:12px 0 0; color:var(--muted); font-size:12px;">
+                (These are listed as popular dishes on Yelp; availability can vary.)
+              </p>
+            </div>
+          </div>
+
+          <div class="card" style="padding:18px;">
+            <h3 style="margin:0 0 8px; font-size:15px;">Want online ordering?</h3>
+            <p style="margin:0 0 14px; color:var(--muted); font-size:13px;">
+              If Devoted offers takeout/delivery links, you can add them here as buttons.
+            </p>
+
+            <!-- Replace placeholders below if you have official ordering/reservation links -->
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a class="btn" href="https://www.yelp.com/biz/devoted-stillwater" target="_blank" rel="noreferrer">Order / Details (Yelp)</a>
+              <a class="btn" href="tel:+14053324144">Call to Order</a>
+              <a class="btn" href="https://www.google.com/maps?q=Devoted+613+S+Lewis+St+Stillwater+OK+74074" target="_blank" rel="noreferrer">Directions</a>
+            </div>
+
+            <div style="margin-top:16px; padding-top:16px; border-top:1px solid var(--line);">
+              <h3 style="margin:0 0 8px; font-size:15px;">Add your own photos</h3>
+              <p style="margin:0; color:var(--muted); font-size:13px;">
+                If you have permission to use Devoted’s photos, drop them into an <code>/images</code> folder and
+                swap in real image tags (or a carousel) here.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>Location</h2>
+            <p>Devoted is located at 613 S Lewis St in Stillwater, OK.</p>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="card" style="padding:18px;">
+            <h3 style="margin:0 0 8px; font-size:15px;">Find us</h3>
+            <p style="margin:0 0 14px; color:var(--muted); font-size:13px;">
+              Look for CM Asian Market—Devoted is inside.
+            </p>
+
+            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+              <a class="btn primary" href="https://www.google.com/maps?q=Devoted+613+S+Lewis+St+Stillwater+OK+74074" target="_blank" rel="noreferrer">Open in Google Maps</a>
+              <a class="btn" href="tel:+14053324144">Call</a>
+            </div>
+
+            <div class="feature" style="margin-top:6px;">
+              <h3 style="margin:0 0 6px;">Address</h3>
+              <p style="margin:0;">613 S Lewis St, Stillwater, OK 74074</p>
+            </div>
+          </div>
+
+          <iframe
+            class="map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Devoted%20613%20S%20Lewis%20St%20Stillwater%20OK%2074074&output=embed"
+            title="Map to Devoted, Stillwater OK"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>Reviews</h2>
+            <p>For the full set of reviews and the latest ratings, visit Yelp.</p>
+          </div>
+        </div>
+
+        <div class="grid3">
+          <div class="quote">
+            <p>“A hidden gem in the back of an Asian market—food hit way above expectations.”</p>
+            <small>Paraphrased from a Yelp review; read more on Yelp.</small>
+          </div>
+          <div class="quote">
+            <p>“Ramen and dumplings are a go-to—worth the visit if you’re in Stillwater.”</p>
+            <small>Summary of common Yelp feedback; see details on Yelp.</small>
+          </div>
+          <div class="quote">
+            <p>“Cozy, casual vibe with consistently solid bowls.”</p>
+            <small>General review theme; check Yelp for current posts and specifics.</small>
+          </div>
+        </div>
+
+        <div style="margin-top:14px;">
+          <a class="btn primary" href="https://www.yelp.com/biz/devoted-stillwater" target="_blank" rel="noreferrer">Open Yelp Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Call to action">
+      <div class="wrap">
+        <div class="card" style="padding:18px;">
+          <div class="grid2" style="align-items:center;">
+            <div>
+              <h2 style="margin:0 0 6px; font-size:18px; letter-spacing:.14em; text-transform:uppercase;">Visit Devoted</h2>
+              <p style="margin:0; color:var(--muted); font-size:13px;">
+                Lunch and dinner hours are listed above. For menu updates and specials, Facebook is usually the fastest.
+              </p>
+            </div>
+            <div style="display:flex; gap:10px; justify-content:flex-end; flex-wrap:wrap;">
+              <a class="btn primary" href="https://www.facebook.com/devotedstillwaterok/" target="_blank" rel="noreferrer">Facebook Updates</a>
+              <a class="btn" href="https://www.google.com/maps?q=Devoted+613+S+Lewis+St+Stillwater+OK+74074" target="_blank" rel="noreferrer">Directions</a>
+              <a class="btn" href="tel:+14053324144">Call</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footerRow">
+        <div class="finePrint">
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:8px;">
+            <div class="logo" aria-hidden="true" style="width:34px; height:34px; border-radius:12px;">D</div>
+            <div>
+              <div style="color:var(--text); font-weight:700; letter-spacing:.12em; text-transform:uppercase;">Devoted</div>
+              <div>613 S Lewis St, Stillwater, OK 74074 • (405) 332-4144</div>
+            </div>
+          </div>
+
+          <p style="margin:0;">
+            Information on this page is compiled from public business listings (Yelp/Facebook/Visit Stillwater). Hours and menu may change—use the buttons above for the latest updates.
+          </p>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <a class="btn" href="https://www.facebook.com/devotedstillwaterok/" target="_blank" rel="noreferrer">Facebook</a>
+          <a class="btn" href="https://www.yelp.com/biz/devoted-stillwater" target="_blank" rel="noreferrer">Yelp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const ham = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (ham && mobileMenu){
+      ham.addEventListener('click', () => {
+        const open = mobileMenu.style.display === 'block';
+        mobileMenu.style.display = open ? 'none' : 'block';
+        ham.setAttribute('aria-expanded', String(!open));
+      });
+    }
+
+    // Hours model (Stillwater, OK local time)
+    // Mon-Sat: 11:00–14:30 and 17:00–20:00; Sun: closed
+    const hours = {
+      0: [], // Sun
+      1: [[11,0,14,30],[17,0,20,0]],
+      2: [[11,0,14,30],[17,0,20,0]],
+      3: [[11,0,14,30],[17,0,20,0]],
+      4: [[11,0,14,30],[17,0,20,0]],
+      5: [[11,0,14,30],[17,0,20,0]],
+      6: [[11,0,14,30],[17,0,20,0]],
+    };
+
+    // Convert "now" to America/Chicago time without external libs:
+    // We use Intl.DateTimeFormat to get components in that timezone.
+    function nowInChicago(){
+      const dtf = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/Chicago',
+        weekday: 'short',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false,
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+      });
+      const parts = dtf.formatToParts(new Date());
+      const get = (type) => parts.find(p => p.type === type)?.value;
+      // weekday isn't numeric, but we can get local day index by formatting with weekday and mapping:
+      const wd = get('weekday'); // e.g., "Mon"
+      const map = {Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6};
+      return {
+        dayIndex: map[wd] ?? 0,
+        hour: parseInt(get('hour') || '0', 10),
+        minute: parseInt(get('minute') || '0', 10),
+      };
+    }
+
+    function minutes(h, m){ return h*60 + m; }
+
+    function formatTime(h, m){
+      const ampm = h >= 12 ? 'PM' : 'AM';
+      let hh = h % 12; if (hh === 0) hh = 12;
+      const mm = String(m).padStart(2,'0');
+      return `${hh}:${mm} ${ampm}`;
+    }
+
+    function computeStatus(){
+      const statusText = document.getElementById('statusText');
+      const statusDot = document.getElementById('statusDot');
+      const openBadge = document.getElementById('openBadge');
+      const nextChange = document.getElementById('nextChange');
+      if (!statusText || !statusDot || !openBadge || !nextChange) return;
+
+      const t = nowInChicago();
+      const windows = hours[t.dayIndex] || [];
+      const nowM = minutes(t.hour, t.minute);
+
+      let isOpen = false;
+      let next = null; // {type:'closes'|'opens', h,m}
+
+      // Find if within a window
+      for (const w of windows){
+        const start = minutes(w[0], w[1]);
+        const end = minutes(w[2], w[3]);
+        if (nowM >= start && nowM < end){
+          isOpen = true;
+          next = { type:'closes', h:w[2], m:w[3] };
+          break;
+        }
+        if (nowM < start && !next){
+          next = { type:'opens', h:w[0], m:w[1] };
+        }
+      }
+
+      // If no next window today, look ahead to next open day
+      if (!next){
+        for (let i=1; i<=7; i++){
+          const di = (t.dayIndex + i) % 7;
+          const wins = hours[di] || [];
+          if (wins.length){
+            next = { type:'opens', h:wins[0][0], m:wins[0][1], dayOffset:i };
+            break;
+          }
+        }
+      }
+
+      statusDot.classList.toggle('open', isOpen);
+      statusDot.classList.toggle('closed', !isOpen);
+
+      if (isOpen){
+        openBadge.textContent = 'Open now';
+        statusText.textContent = 'We’re currently open (based on posted hours).';
+        nextChange.textContent = next ? `Closes at ${formatTime(next.h, next.m)}` : '—';
+      } else {
+        openBadge.textContent = 'Closed now';
+        statusText.textContent = 'We’re currently closed (based on posted hours).';
+        if (next){
+          const prefix = next.dayOffset && next.dayOffset > 0 ? 'Next opens' : 'Opens';
+          nextChange.textContent = `${prefix} at ${formatTime(next.h, next.m)}`;
+        } else {
+          nextChange.textContent = '—';
+        }
+      }
+    }
+
+    computeStatus();
+    setInterval(computeStatus, 60 * 1000);
+  </script>
+</body>
+</html>
